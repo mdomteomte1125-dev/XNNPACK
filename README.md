@@ -129,3 +129,7 @@ Benchmarked on Feb 8, 2022 with `end2end-bench --benchmark_min_time=5` on a Rasp
 ## Acknowledgements
 
 XNNPACK is based on [QNNPACK](https://github.com/pytorch/QNNPACK) library. Over time its codebase diverged a lot, and XNNPACK API is no longer compatible with QNNPACK.
+./gradlew assembleDebug
+app/build/outputs/apk/debug/app-debug.apk
+Myra-Final.apk
+Myra-Final-Download.zip
